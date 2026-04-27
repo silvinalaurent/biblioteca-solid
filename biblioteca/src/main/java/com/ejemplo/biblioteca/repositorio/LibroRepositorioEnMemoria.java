@@ -1,12 +1,13 @@
 package com.ejemplo.biblioteca.repositorio;
 
-import com.ejemplo.biblioteca.modelo.Libro;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.List;
 import java.util.Map;
 import java.util.Optional;
 import java.util.stream.Collectors;
+
+import com.ejemplo.biblioteca.modelo.Libro;
 
 /**
  * Implementación en memoria del repositorio de libros.
@@ -42,6 +43,7 @@ public class LibroRepositorioEnMemoria implements LibroRepositorio {
     @Override
     public List<Libro> obtenerDisponibles() {
         return almacenamiento.values().stream()
+        
             .filter(Libro::isDisponible)
             .collect(Collectors.toList());
     }

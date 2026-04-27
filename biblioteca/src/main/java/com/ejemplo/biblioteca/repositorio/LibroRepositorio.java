@@ -1,8 +1,9 @@
 package com.ejemplo.biblioteca.repositorio;
 
-import com.ejemplo.biblioteca.modelo.Libro;
 import java.util.List;
 import java.util.Optional;
+
+import com.ejemplo.biblioteca.modelo.Libro;
 
 /**
  * Contrato para el almacenamiento de libros.
@@ -39,6 +40,7 @@ public interface LibroRepositorio {
      */
     List<Libro> obtenerTodos();
 
+    
     /**
      * Devuelve solo los libros disponibles para préstamo.
      *
